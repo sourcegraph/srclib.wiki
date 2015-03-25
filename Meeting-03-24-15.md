@@ -11,6 +11,7 @@
 * schedule weekly or monthly hangout with srclib team
 * work on src q
 * add bugs to wiki
+
 ### srclib dev organization
 How  can the (progress, details of) srclib work that we do be as transparent as possible for outsiers?
 
