@@ -16,25 +16,23 @@
 How  can the (progress, details of) srclib work that we do be as transparent as possible for outsiers?
 
 Let's use slack more. How about 1 channel per toolchain, of per concept (srclib.org webpage)
---> find the smallest set of channels that we can work with
---> channels: website, docs, toolchains (1 channel, split them later when volumes of communication grow)
+* find the smallest set of channels that we can work with
+* channels: website, docs, toolchains (1 channel, split them later when volumes of communication grow)
 
 For people that are not on Slack: how can you make sure people are able to see what's  happening?
+* one idea is a project/ticket management system, very lightweight, so it isn't a drag to make a new ticket or to keep track of them. Redmine is one ticket system that has  a lot of extensions available.
+* another idea can be to assign contributors to components as representatives that ought to keep their project page  / roadmap up to date.
 
-    --> one idea is a project/ticket management system, very lightweight, so it isn't a drag to make a new ticket or to keep track of them. Redmine is one ticket system that has  a lot of extensions available.
-    
-    --> another idea can be to assign contributors to components as representatives that ought to keep their project page  / roadmap up to date.
 ### frontpage
-
---> short description of what srclib is?
---> how others have used it (in the future)
+* short description of what srclib is?
+* how others have used it (in the future)
 
 ### scanner output
 
 reference data type: documented with a Go type
 https://srclib.org/toolchains/scanner-output/
 
---> it's JSON, focus more on that. visitors might not need all information here to use it.
+* it's JSON, focus more on that. visitors might not need all information here to use it.
 
 ### srclib documentation in general
 what documentation should be here first? what does someone watching srclib.org need to know, and how can you pull that out of the makedoc script?
