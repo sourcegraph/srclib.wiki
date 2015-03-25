@@ -1,6 +1,7 @@
 ### actionable items
 #### Jelmer
 * sign up for the mailing lists
+* get srclib feedback from Ph.D. friend.
 * srclib welcome /introductory text
 * read srclib-go documentation and code
 * start focusing on the API page.
