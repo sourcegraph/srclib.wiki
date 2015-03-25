@@ -1,0 +1,16 @@
+* src q roadmap
+guide: [STATE] title -- date  :person:
+(google docs needs org mode)
+** TODO responsive cli -- some date                                   :samer:
+** TODO fuzzy, dwim search interface -- some date                     :samer:
+ - Search backend (try to reuse sourcegraph/search pkg and go-sourcegraph tokenizer)
+** TODO invisible, fast background builds -- some date                 :todo:
+ - invisible to the user (run as daemon?)
+** TODO polish -- some date                                            :todo:
+ - give users more confidence that errors are reported if they occur
+** TODO docs and splash page -- some date                              :todo:
+** TODO search against remote dependencies                             :todo:
+ - Searching simultaneously against both local code and Sourcegraph.com-hosted code
+** TODO install/packaging                                              :todo:
+ - finish brew application
+ - make srclib's install one step
